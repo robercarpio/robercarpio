@@ -1,49 +1,11 @@
-<h1 align="center"><b>Hi , I'm Rober Carpio </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<br>
+<p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/headers/34-playlist-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/headers/34-playlist-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/headers/34-playlist-dark.svg"><img src="assets/headers/34-playlist-light.svg" alt="Rober Carpio, Software Developer. Playlist of projects: libft, ft_irc, inception, philosophers and so_long" width="100%" align="top"></picture></p>
 
-## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
+<p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/about-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/readme/about-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/about-dark.svg"><img src="assets/readme/about-light.svg" alt="About me. Hi, I&#x27;m Rober. For me, programming is about solving problems: breaking them down, understanding them and finding a clean solution. That&#x27;s what I enjoy, whether I&#x27;m building a website, an app or a game. Some of the projects I&#x27;m proudest of are Lupia, minishell and cub3D. Focus: Systems · Full-stack web · AI. School: 42 Madrid. Awards: Hackathon winner" width="100%" align="top"></picture></p>
 
-<picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
+<p align="center"><a href="https://github.com/robercarpio/lupia"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/np-head-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/readme/np-head-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/np-head-dark.svg"><img src="assets/readme/np-head-light.svg" alt="Now playing: LUPIA" width="100%" align="top"></picture></a><a href="https://github.com/robercarpio/lupia"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/lupia-m-dark.png"><source media="(max-width: 600px)" srcset="assets/readme/lupia-m-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/lupia-dark.png"><img src="assets/readme/lupia-light.png" alt="LUPIA dashboard with sales, tickets and detected anomalies across 220 restaurants" width="100%" align="top"></picture></a><a href="https://github.com/robercarpio/lupia"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/np-notes-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/readme/np-notes-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/np-notes-dark.svg"><img src="assets/readme/np-notes-light.svg" alt="LUPIA. Finds unusual drops and spikes in restaurant sales, and has an assistant you can ask about them by chat or voice. Team project: I built most of the React frontend and the FastAPI backend. Made with React, Vite, Python, FastAPI, Databricks, DuckDB and Docker. Screenshot taken in demo mode, with synthetic data." width="100%" align="top"></picture></a></p>
 
-<br><br>
+<p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/disc-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/readme/disc-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/disc-dark.svg"><img src="assets/readme/disc-light.svg" alt="More projects" width="100%" align="top"></picture></p>
 
-- :technologist: I am a Junior Software Developer
-- :school: Student at 42 Madrid
-- :trophy: 1x `Hackathon` winner.
-<br>
+<p align="center"><a href="https://github.com/robercarpio/cub3d"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/album-cub3d-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/readme/album-cub3d-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/album-cub3d-dark.svg"><img src="assets/readme/album-cub3d-light.svg" alt="cub3d: A first-person 3D engine: textured walls, movement and a minimap. C · raycasting, trigonometry" width="50%" align="top"></picture></a><a href="https://github.com/robercarpio/minishell"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/album-minishell-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/readme/album-minishell-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/album-minishell-dark.svg"><img src="assets/readme/album-minishell-light.svg" alt="minishell: A Unix shell from scratch: pipes, redirections, subshells, wildcards. C · processes, signals, parsing" width="50%" align="top"></picture></a><a href="https://github.com/robercarpio/push_swap"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/album-push_swap-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/readme/album-push_swap-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/album-push_swap-dark.svg"><img src="assets/readme/album-push_swap-light.svg" alt="push_swap: Sorts with two stacks and 11 moves, in as few steps as possible. C · 500 numbers in ~5,067 moves" width="50%" align="top"></picture></a><a href="https://github.com/robercarpio/get_next_line"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/album-get_next_line-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/readme/album-get_next_line-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/album-get_next_line-dark.svg"><img src="assets/readme/album-get_next_line-light.svg" alt="get_next_line: Reads a file one line at a time, whatever the buffer size. C · file descriptors, memory" width="50%" align="top"></picture></a></p>
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"><b> Skills</b>
-<br>
-
-
-
-<p align="center">
-
-- **Languages**:
-    
-    ![C](https://img.shields.io/badge/C%20-%232370ED.svg?style=for-the-badge&logo=c&logoColor=white)
-    ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-    ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-
-<br>   
-    
-- **Front-End Development**:
-
-   ![HTML5](https://img.shields.io/badge/HTML5%20-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-   ![CSS3](https://img.shields.io/badge/CSS%20-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-   ![JavaScript](https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-
-<br>
-
-- **Frameworks**:
-
-    ![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=for-the-badge&logo=symfony&logoColor=white)
-    
-<br>
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=robercarpio&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=robercarpio&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=robercarpio&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-<br>
+<p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/stack-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/readme/stack-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/stack-dark.svg"><img src="assets/readme/stack-light.svg" alt="Tech stack. Languages: C, C++, Python, JavaScript, Java, PHP. Web: React, FastAPI, Symfony, HTML5, CSS. Tools: Docker, Linux, Git" width="100%" align="top"></picture></p>
